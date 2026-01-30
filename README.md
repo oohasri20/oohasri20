@@ -1,16 +1,29 @@
 ## Hi there 👋
+Business Analyst | Analytics + Reporting | SQL • Power BI • Tableau | Agile • UAT • Requirements
 
-<!--
-**oohasri20/oohasri20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### About
+I'm a Buiness Analyst experienced across healthcare operations, product lifecycle support, and data analytics.
 
-Here are some ideas to get you started:
+### What I do best
+ Requirements elicitation, BRD/FRD, user stories, acceptance criteria
+ UAT planning, test scenarios, defect tracking, release support
+ SQL-based analysis, data validation, and KPI reporting
+ Dashboard development in Power BI / Tableau for operational visibility
+ Process mapping and workflow improvement with cross-functional teams
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Impact highlights
+ Improved reporting turnaround and data quality through validation controls  
+ Built dashboards that increased adoption and operational visibility  
+ Reduced rework and post-deployment issues through structured UAT and clearer requirements
+
+### Portfolio projects (case studies)
+ [Healthcare Operations Dashboard (Power BI + SQL)](https://github.com/oohasri20/healthcare-ops-dashboard)
+ [Product Requirements + UAT Case Study (Agile)](https://github.com/oohasri20/product-requirements-uat)
+ [Data Quality & Reporting Automation (SQL)](https://github.com/oohasri20/data-quality-automation)
+
+### Tools & skills
+SQL • Power BI • Tableau • Excel • Python • Jira • Confluence • Visio/BPMN • SDLC • Agile/Scrum
+
+### Contact
+ LinkedIn: 
+ Email: oohasri.nayudu20@gmail.com
