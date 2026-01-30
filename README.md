@@ -17,8 +17,8 @@ I'm a Buiness Analyst experienced across healthcare operations, product lifecycl
  Reduced rework and post-deployment issues through structured UAT and clearer requirements
 
 ### Portfolio projects (case studies)
- [Healthcare Operations Dashboard (Power BI + SQL)](https://github.com/oohasri20/healthcare-ops-dashboard)
- [Product Requirements + UAT Case Study (Agile)](https://github.com/oohasri20/product-requirements-uat)
+ [Healthcare Operations Dashboard](https://github.com/oohasri20/healthcare-ops-dashboard)
+ [Product Requirements + UAT](https://github.com/oohasri20/product-requirements-uat)
  [Data Quality & Reporting Automation (SQL)](https://github.com/oohasri20/data-quality-automation)
 
 ### Tools & skills
